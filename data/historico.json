@@ -1,0 +1,47 @@
+[
+    {
+        "pergunta": "oi",
+        "resposta": null,
+        "encontrou_resposta": false
+    },
+    {
+        "pergunta": "o que é python",
+        "resposta": "Python é uma linguagem de programação simples, muito usada para automação, dados, inteligência artificial e desenvolvimento web.",
+        "encontrou_resposta": true
+    },
+    {
+        "pergunta": "ok",
+        "resposta": null,
+        "encontrou_resposta": false
+    },
+    {
+        "pergunta": "vish",
+        "resposta": null,
+        "encontrou_resposta": false
+    },
+    {
+        "pergunta": "o que é variavel",
+        "resposta": null,
+        "encontrou_resposta": false
+    },
+    {
+        "pergunta": "o que é váriavel",
+        "resposta": null,
+        "encontrou_resposta": false
+    },
+    {
+        "pergunta": "o que é variável",
+        "resposta": null,
+        "encontrou_resposta": false
+    },
+    {
+        "pergunta": "o que é uma variável",
+        "resposta": "Uma variável é um nome que guarda um valor na memória do programa.",
+        "encontrou_resposta": true
+    },
+    {
+        "pergunta": "ta",
+        "resposta": null,
+        "encontrou_resposta": false
+    }
+]

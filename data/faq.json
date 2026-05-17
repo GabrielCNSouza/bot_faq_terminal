@@ -1,0 +1,14 @@
+[
+  {
+    "pergunta": "o que é python",
+    "resposta": "Python é uma linguagem de programação simples, muito usada para automação, dados, inteligência artificial e desenvolvimento web."
+  },
+  {
+    "pergunta": "o que é json",
+    "resposta": "JSON é um formato de texto usado para armazenar e trocar dados de forma organizada."
+  },
+  {
+    "pergunta": "o que é uma variável",
+    "resposta": "Uma variável é um nome que guarda um valor na memória do programa."
+  }
+]
